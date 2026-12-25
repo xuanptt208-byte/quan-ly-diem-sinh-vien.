@@ -137,5 +137,5 @@ plt.close(fig)
 st.markdown("---")
 
 st.caption(
-    "Người tạo ứng dụng: Trần Thị Yến My | MSSV: 051308008817"
+    "Người tạo ứng dụng: Phan Thi Thanh Xuan | MSSV: 051308008707"
 )
